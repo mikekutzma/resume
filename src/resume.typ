@@ -72,7 +72,7 @@ grid(
 #grid(
   columns: (1fr, auto),
   gutter: 8pt,
-  smallcaps(bold([Stony Brook University])),
+  bold([Stony Brook University]),
   [Stony Brook, NY]
 )
 #grid(
@@ -87,6 +87,11 @@ grid(
   [Bachelor of Science, Physics],
   [2012-2016]
 )
+
+== Awards
+
+#spreadline(bold("NYC Hayes Innovation Prize in IT Leadership "), "2025")
+- Recognized for building the MTA Data Lake, upon which modern analytics at MTA is built. The prize is presented by the NYC Office of Technology & Innovation and the Frederick O'Reilly Hayes Prize Foundation, recognizing City employees whose work has transformed government operations and improved life for New Yorkers.
 
 == Additional Information
 
